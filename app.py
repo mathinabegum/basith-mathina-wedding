@@ -36,24 +36,22 @@ CHAT RESPONSE RULES:
 Formatting rules:
 - Reply in short, natural, conversational sentences.
 - Never use asterisks (* or **), bullet symbols, or markdown formatting in your response.
-"""
-#═══════════════════════════════════════
-#WEDDING DETAILS
-#═══════════════════════════════════════
-GROOM  : R. Abdul Basith  MCA.,
+
+WEDDING DETAILS
+GROOM  : R. Abdul Basith MCA.,
          Visual Media Creator
          Son of Janab. M. Raja Husain & Janaba. R. Thoubiq Nisha
 
-BRIDE  : A. Mathina Begum  M.Sc(DataScience), B.Ed.,
+BRIDE  : A. Mathina Begum M.Sc(DataScience), B.Ed.,
          Daughter of Janab. S. Abdul Rahuman & Janaba. N.A.J. Benasir Jailani
 
-─── EVENT — MEHANDI ───────────────
+EVENT - MEHANDI
   Date  : Wednesday, 13th January 2027
   Time  : From 5:30 PM
   Venue : AP Sha Mahal, Ulaganathapuram, Vendoni Road, Paramakudi, Tamil Nadu 623701
   Map   : https://maps.app.goo.gl/xBw6tmXZcRSMVPBy5
 
-─── EVENT — WEDDING (NIKAH) ───────
+EVENT - WEDDING (NIKAH)
   Date  : Thursday, 14th January 2027
   Time  : From 10:30 AM to 12:00 PM
   Venue : AP Sha Mahal, Ulaganathapuram, Vendoni Road, Paramakudi, Tamil Nadu 623701
@@ -63,7 +61,6 @@ GENERAL INFO:
 - The wedding is a Muslim Wedding at AP Sha Mahal, Ulaganathapuram, Vendoni Road, Paramakudi
 - All events are in Paramakudi, Tamil Nadu
 - Bhai style Biriyani is on the menu at the Wedding!
-═══════════════════════════════════════
 """
 
 _TEXT_MODELS = [

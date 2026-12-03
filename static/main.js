@@ -40,24 +40,30 @@
       position: 'fixed',
       bottom: '24px',
       left: '20px',
-      width: '46px',
-      height: '46px',
+      width: '48px',
+      height: '48px',
       borderRadius: '50%',
       background: 'linear-gradient(135deg, #8b6914, #c9a84c)',
       color: '#ffffff',
       border: '1.5px solid rgba(255,255,255,0.25)',
       boxShadow: '0 4px 16px rgba(201,168,76,0.35)',
       cursor: 'pointer',
-      zIndex: '999',
+      zIndex: '10000',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
       fontSize: '1rem',
-      transition: 'transform 0.25s ease, opacity 0.25s ease',
+      touchAction: 'manipulation',
+      webkitTapHighlightColor: 'transparent',
+      transition: 'transform 0.2s ease, opacity 0.2s ease',
     });
 
-    btn.addEventListener('click', () => {
-      if (audio.paused) {
+    function toggleAudio(e) {
+      e.preventDefault();
+      e.stopPropagation();
+
+      if (audio.paused || audio.muted) {
+        audio.muted = false;
         audio.play().catch(() => {});
         btn.innerHTML = '<i class="fas fa-volume-up"></i>';
         btn.style.opacity = '1';
@@ -66,8 +72,9 @@
         btn.innerHTML = '<i class="fas fa-volume-mute"></i>';
         btn.style.opacity = '0.7';
       }
-    });
+    }
 
+    btn.addEventListener('click', toggleAudio);
     document.body.appendChild(btn);
   }
 
@@ -87,7 +94,9 @@
 
 /* ─── AOS (Animate on Scroll) ────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-  AOS.init({ once: true, offset: 60, easing: 'ease-out-quart' });
+  if (window.AOS) {
+    AOS.init({ once: true, offset: 60, easing: 'ease-out-quart' });
+  }
 });
 
 /* ═══════════════════════════════════════
@@ -95,7 +104,10 @@ document.addEventListener('DOMContentLoaded', () => {
 ═══════════════════════════════════════ */
 (function initPetals() {
   const canvas = document.getElementById('petals-canvas');
-  const ctx    = canvas.getContext('2d');
+  if (!canvas) return;
+  canvas.style.pointerEvents = 'none';
+
+  const ctx = canvas.getContext('2d');
   let W, H;
 
   function resize() {
@@ -199,7 +211,7 @@ const voiceBot = (() => {
     panelOpen = !panelOpen;
     const panel = document.getElementById('bot-panel');
     const badge = document.querySelector('.bot-badge');
-    panel.classList.toggle('open', panelOpen);
+    if (panel) panel.classList.toggle('open', panelOpen);
     if (badge) badge.style.display = panelOpen ? 'none' : '';
   }
 

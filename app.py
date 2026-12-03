@@ -37,7 +37,7 @@ Formatting rules:
 - Reply in short, natural, conversational sentences.
 - Never use asterisks (* or **), bullet symbols, or markdown formatting in your response.
 """
-═══════════════════════════════════════
+#═══════════════════════════════════════
 WEDDING DETAILS
 ═══════════════════════════════════════
 GROOM  : R. Abdul Basith  MCA.,

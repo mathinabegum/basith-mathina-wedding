@@ -38,8 +38,8 @@ Formatting rules:
 - Never use asterisks (* or **), bullet symbols, or markdown formatting in your response.
 """
 #═══════════════════════════════════════
-WEDDING DETAILS
-═══════════════════════════════════════
+#WEDDING DETAILS
+#═══════════════════════════════════════
 GROOM  : R. Abdul Basith  MCA.,
          Visual Media Creator
          Son of Janab. M. Raja Husain & Janaba. R. Thoubiq Nisha
@@ -60,9 +60,9 @@ BRIDE  : A. Mathina Begum  M.Sc(DataScience), B.Ed.,
   Map   : https://maps.app.goo.gl/xBw6tmXZcRSMVPBy5
 
 GENERAL INFO:
-• The wedding is a Muslim Wedding at AP Sha Mahal, Ulaganathapuram, Vendoni Road, Paramakudi
-• All events are in Paramakudi, Tamil Nadu
-• Bhai style Biriyani is on the menu at the Wedding!
+- The wedding is a Muslim Wedding at AP Sha Mahal, Ulaganathapuram, Vendoni Road, Paramakudi
+- All events are in Paramakudi, Tamil Nadu
+- Bhai style Biriyani is on the menu at the Wedding!
 ═══════════════════════════════════════
 """
 

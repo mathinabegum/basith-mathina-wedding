@@ -233,15 +233,18 @@
     <div class="venue-grid" style="grid-template-columns: 1fr; max-width: 520px; margin: 0 auto;">
 
       <div class="venue-card" data-aos="fade-up">
-        <div class="venue-visual mahal-bg">
+        <div class="venue-visual mahal-bg" style="pointer-events: none;">
           <i class="fas fa-building venue-icon"></i>
           <span>AP Sha Mahal</span>
         </div>
-        <div class="venue-info">
+        <div class="venue-info" style="position: relative; z-index: 30;">
           <h4>AP Sha Mahal</h4>
           <p><i class="fas fa-map-pin"></i>Ulaganathapuram, Vendoni Road, Paramakudi, Tamil Nadu 623701</p>
           <p><i class="fas fa-calendar-check"></i>Mehandi: 13 Jan · 5:30 PM &nbsp;|&nbsp; Wedding: 14 Jan · 10:30 AM</p>
-          <a href="https://www.google.com/maps/search/?api=1&query=AP+Sha+Mahal,+Ulaganathapuram,+Vendoni+Road,+Paramakudi,+Tamil+Nadu+623701" class="btn-dir outline" style="position: relative; z-index: 50; display: inline-block; touch-action: manipulation;">
+          <a href="https://maps.google.com/?q=AP+Sha+Mahal,+Ulaganathapuram,+Vendoni+Road,+Paramakudi,+Tamil+Nadu+623701"
+             onclick="window.location.href=this.href; return false;"
+             class="btn-dir outline"
+             style="position: relative; z-index: 99; display: inline-flex; align-items: center; cursor: pointer; touch-action: manipulation;">
             <i class="fas fa-external-link-alt"></i>&nbsp;Open in Maps
           </a>
         </div>

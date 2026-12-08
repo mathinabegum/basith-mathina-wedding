@@ -948,6 +948,7 @@ main{position:relative;z-index:1}
    (fixes for phones < 480px)
 ═══════════════════════════ */
 @media(max-width:480px){
+   
 
   /* Reduce large section padding on small screens */
   #verse    { padding:48px 16px }
@@ -976,4 +977,14 @@ main{position:relative;z-index:1}
     bottom:max(16px, env(safe-area-inset-bottom, 16px));
     right:14px;
   }
+}
+
+/* Fix mobile touch blocking overlays */
+#petals-canvas,
+#loader.hidden,
+.venue-card::before,
+.venue-card::after,
+.venue-visual::before,
+.venue-visual::after {
+  pointer-events: none !important;
 }
